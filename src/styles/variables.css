@@ -1,0 +1,29 @@
+:root {
+  /* Sharpteeth Brand */
+  --brand-red: #FF0000;
+  --brand-black: #000000;
+
+  /* UI Backgrounds (Avid style) */
+  --bg-black: #0A0A0A;
+  --bg-dark: #1A1A1A;
+  --bg-panel: #2B2B2B;
+  --bg-medium: #3A3A3A;
+  --bg-light: #4A4A4A;
+
+  /* Timeline Clip Colors */
+  --clip-red: #FF0000;
+  --clip-blue: #4A9EFF;
+  --clip-purple: #B84AFF;
+  --clip-cyan: #00D9FF;
+  --clip-magenta: #FF00AA;
+  --clip-yellow: #FFD700;
+
+  /* Text */
+  --text-white: #FFFFFF;
+  --text-gray: #CCCCCC;
+  --text-muted: #888888;
+
+  /* Borders */
+  --border-dark: #000000;
+  --border-medium: rgba(255, 255, 255, 0.1);
+}

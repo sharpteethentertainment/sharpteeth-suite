@@ -1,0 +1,96 @@
+.binsPanel {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-panel);
+  border-right: 1px solid var(--border-dark);
+  overflow: hidden;
+}
+
+.header {
+  padding: 8px 12px;
+  background: var(--bg-dark);
+  border-bottom: 1px solid var(--border-dark);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--text-gray);
+}
+
+.binsList {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.bin {
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.binHeader {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: var(--bg-medium);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.binHeader:hover {
+  background: var(--bg-light);
+}
+
+.arrow {
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.binContent {
+  background: var(--bg-panel);
+}
+
+.projectItem {
+  display: flex;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-bottom: 1px solid var(--border-medium);
+}
+
+.projectItem:hover {
+  background: var(--bg-medium);
+}
+
+.projectItem.active {
+  background: var(--bg-light);
+}
+
+.colorBar {
+  width: 3px;
+  margin-right: 10px;
+  border-radius: 2px;
+}
+
+.projectInfo {
+  flex: 1;
+}
+
+.projectTitle {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-white);
+  margin-bottom: 2px;
+}
+
+.projectMeta {
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.binStats {
+  padding: 8px 12px;
+  background: var(--bg-dark);
+  border-top: 1px solid var(--border-dark);
+  font-size: 10px;
+  color: var(--text-muted);
+}

@@ -1,0 +1,59 @@
+{
+  "showreel": {
+    "title": "Sharpteeth Showreel 2024",
+    "platform": "youtube",
+    "video_id": "EIfyUGRkZWw",
+    "duration": "2:30"
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "WAKE UP",
+      "year": 2024,
+      "genre": "Music Video",
+      "duration": "3:15",
+      "synopsis": "Un music video visivamente striking che esplora temi di risveglio e consapevolezza.",
+      "platform": "youtube",
+      "video_id": "EIfyUGRkZWw",
+      "director": "Sharpteeth Team",
+      "timeline_color": "#FF0000",
+      "festivals": []
+    },
+    {
+      "id": 2,
+      "title": "Floatin'",
+      "year": 2024,
+      "genre": "Music Video",
+      "duration": "2:45",
+      "synopsis": "Un viaggio onirico attraverso suono e immagine.",
+      "platform": "youtube",
+      "video_id": "7RT6zLpl7O4",
+      "director": "Sharpteeth Team",
+      "timeline_color": "#4A9EFF",
+      "festivals": []
+    },
+    {
+      "id": 3,
+      "title": "RINSE & REPEAT",
+      "year": 2024,
+      "genre": "Short Film",
+      "duration": "4:20",
+      "synopsis": "Una narrazione ciclica che esplora routine e ripetizione.",
+      "platform": "vimeo",
+      "video_id": "1108710622",
+      "director": "Sharpteeth Team",
+      "timeline_color": "#B84AFF",
+      "festivals": []
+    }
+  ],
+  "about": {
+    "company_name": "Sharpteeth Entertainment",
+    "tagline": "Bite into Cinema",
+    "bio": "Sharpteeth Entertainment è una casa di produzione cinematografica indipendente specializzata in contenuti visivi audaci e narrativa innovativa.",
+    "contact": {
+      "email": "info@sharpteeth.com",
+      "instagram": "@sharpteeh_ent",
+      "vimeo": "sharpteeth"
+    }
+  }
+}
