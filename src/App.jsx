@@ -163,8 +163,8 @@ function App() {
     }
   };
 
-  // Handle play/pause toggle
-  const handlePlayPause = () => {
+  // Handle play/pause toggle (memoized to prevent keyboard handler recreation)
+  const handlePlayPause = useCallback(() => {
     // Prevent rapid state changes that cause AbortError
     if (isChangingPlayingStateRef.current) {
       return;
@@ -173,21 +173,24 @@ function App() {
     isChangingPlayingStateRef.current = true;
     isManualSeekingRef.current = true;
 
-    const newPlayingState = !playing;
-    setPlaying(newPlayingState);
+    setPlaying(prev => {
+      const newPlayingState = !prev;
 
-    // If starting playback and no project is selected, select the first clip (RINSE & REPEAT)
-    if (newPlayingState && !activeProject) {
-      setActiveProject(projectsData.projects[2]); // RINSE & REPEAT
-      setCurrentTime(0);
-    }
+      // If starting playback and no project is selected, select the first clip (RINSE & REPEAT)
+      if (newPlayingState && !activeProject) {
+        setActiveProject(projectsData.projects[2]); // RINSE & REPEAT
+        setCurrentTime(0);
+      }
+
+      return newPlayingState;
+    });
 
     // Reset the flags after a delay
     setTimeout(() => {
       isChangingPlayingStateRef.current = false;
       isManualSeekingRef.current = false;
     }, 200); // Shorter delay for more responsive playback
-  };
+  }, [activeProject]);
 
   // Memoize frame time constant
   const frameTime = useMemo(() => 1 / 24, []); // 24fps for frame-by-frame navigation
@@ -342,7 +345,7 @@ function App() {
         clearInterval(arrowIntervalRef.current);
       }
     };
-  }, [movePlayhead, timelineClips, activeProject]); // Optimized dependencies
+  }, [movePlayhead, timelineClips, activeProject, handlePlayPause]); // Added handlePlayPause
 
   return (
     <div className={styles.appContainer}>
