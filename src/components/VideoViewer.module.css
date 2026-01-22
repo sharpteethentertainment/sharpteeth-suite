@@ -71,6 +71,19 @@
   height: 100% !important;
   display: block !important;
   border: none !important;
+  pointer-events: none !important;
+}
+
+/* Hide YouTube branding */
+.videoContainer iframe::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  z-index: 999;
 }
 
 .placeholder {
@@ -128,4 +141,25 @@
   50% {
     opacity: 0.5;
   }
+}
+
+/* Program Viewer Logo */
+.logoContainer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-black);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.logo {
+  max-width: 60%;
+  max-height: 60%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
 }

@@ -3,53 +3,93 @@
     "title": "Sharpteeth Showreel 2024",
     "platform": "youtube",
     "video_id": "EIfyUGRkZWw",
-    "duration": "2:30"
+    "duration": "0:32"
   },
   "projects": [
     {
       "id": 1,
       "title": "WAKE UP",
       "year": 2024,
-      "genre": "Music Video",
-      "duration": "3:15",
-      "synopsis": "Un music video visivamente striking che esplora temi di risveglio e consapevolezza.",
-      "platform": "youtube",
-      "video_id": "EIfyUGRkZWw",
+      "genre": "Stylistic Exercise",
+      "duration": "0:32",
+      "synopsis": "WAKE UP is a stylistic exercise exploring form, tension, and visual minimalism. This is not a narrative. It's an observation.",
+      "platform": "vimeo",
+      "video_id": "1156799822",
       "director": "Sharpteeth Team",
       "timeline_color": "#FF0000",
-      "festivals": []
+      "festivals": [],
+      "credits": {
+        "director": "Vajk Chiminello",
+        "cast": [
+          {
+            "actor": "Zeno Zanolli",
+            "character": "Matt Walker"
+          }
+        ]
+      }
     },
     {
       "id": 2,
       "title": "Floatin'",
-      "year": 2024,
-      "genre": "Music Video",
-      "duration": "2:45",
-      "synopsis": "Un viaggio onirico attraverso suono e immagine.",
-      "platform": "youtube",
-      "video_id": "7RT6zLpl7O4",
+      "year": 2025,
+      "genre": "Stylistic Exercise",
+      "duration": "0:33",
+      "synopsis": "FLOATIN' a short stylistic exercise exploring surreal imagery, tension, and the quiet delirium of insomnia. Not a story, but a moment suspended.",
+      "platform": "vimeo",
+      "video_id": "1156796297",
       "director": "Sharpteeth Team",
-      "timeline_color": "#4A9EFF",
-      "festivals": []
+      "timeline_color": "#FF0000",
+      "festivals": [],
+      "credits": {
+        "director": "Vajk Chiminello",
+        "cast": [
+          {
+            "actor": "Zeno Zanolli",
+            "character": "The guy"
+          }
+        ]
+      }
     },
     {
       "id": 3,
       "title": "RINSE & REPEAT",
-      "year": 2024,
-      "genre": "Short Film",
-      "duration": "4:20",
-      "synopsis": "Una narrazione ciclica che esplora routine e ripetizione.",
+      "year": 2025,
+      "genre": "Shortfilm",
+      "duration": "2:27",
+      "synopsis": "When the clock is ticking, even the smallest mistake can feel like the end.",
       "platform": "vimeo",
       "video_id": "1108710622",
       "director": "Sharpteeth Team",
-      "timeline_color": "#B84AFF",
-      "festivals": []
+      "timeline_color": "#FF0000",
+      "festivals": [],
+      "credits": {
+        "director": "Vajk Chiminello",
+        "crew": [
+          { "role": "1st AD", "name": "Matteo Vicinanza" },
+          { "role": "D.O.P", "name": "Giuliana Cale'" },
+          { "role": "1st AC", "name": "Giulio Bochicchio" },
+          { "role": "Sound", "name": "Francesca d'Elia" },
+          { "role": "Boom Operator", "name": "Angelica Cittadini & Giorgia Cocco" },
+          { "role": "Script Supervisor", "name": "Valerio Ardovino" },
+          { "role": "Make-up Artist", "name": "Valeria Costa" }
+        ],
+        "cast": [
+          {
+            "actor": "Zeno Zanolli",
+            "character": "Mattia"
+          },
+          {
+            "actor": "Martino Rabito",
+            "character": "The cyclist"
+          }
+        ]
+      }
     }
   ],
   "about": {
     "company_name": "Sharpteeth Entertainment",
     "tagline": "Bite into Cinema",
-    "bio": "Sharpteeth Entertainment è una casa di produzione cinematografica indipendente specializzata in contenuti visivi audaci e narrativa innovativa.",
+    "bio": "Sharpteeth Entertainment is an independent film production company specializing in bold visual content and innovative storytelling.",
     "contact": {
       "email": "info@sharpteeth.com",
       "instagram": "@sharpteeh_ent",

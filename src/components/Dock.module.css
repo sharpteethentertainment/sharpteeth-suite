@@ -41,6 +41,18 @@
   align-items: center;
 }
 
+.leftSection {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.rightSection {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
 .statusItem {
   display: flex;
   gap: 8px;

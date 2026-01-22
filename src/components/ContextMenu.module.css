@@ -1,0 +1,39 @@
+.contextMenu {
+  position: fixed;
+  background: var(--bg-dark);
+  border: 1px solid var(--border-medium);
+  border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.7);
+  z-index: 10000;
+  min-width: 180px;
+  padding: 4px 0;
+}
+
+.menuItem {
+  padding: 8px 16px;
+  color: var(--text-white);
+  font-size: 12px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  user-select: none;
+  transition: background 0.1s ease;
+}
+
+.menuItem:hover {
+  background: var(--bg-medium);
+}
+
+.shortcut {
+  color: var(--text-muted);
+  font-size: 11px;
+  font-family: 'SF Mono', 'Monaco', 'Courier New', monospace;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border-dark);
+  margin: 4px 8px;
+}

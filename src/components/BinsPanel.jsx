@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { memo } from 'react';
 import styles from './BinsPanel.module.css';
 
 function BinsPanel({ projects, activeProject, onSelectProject }) {
@@ -54,4 +55,4 @@ function BinsPanel({ projects, activeProject, onSelectProject }) {
   );
 }
 
-export default BinsPanel;
+export default memo(BinsPanel);
