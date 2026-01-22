@@ -10,7 +10,7 @@ import Dock from './components/Dock';
 import projectsData from './data/projects.json';
 
 function App() {
-  const [activeProject, setActiveProject] = useState(projectsData.projects[2]); // Start with RINSE & REPEAT (first clip in timeline)
+  const [activeProject, setActiveProject] = useState(projectsData.projects[0]); // Start with RINSE & REPEAT (first clip in timeline)
   const [currentTime, setCurrentTime] = useState(0); // Current playback time in seconds
   const [duration, setDuration] = useState(0); // Total duration
   const [playing, setPlaying] = useState(false);
@@ -40,11 +40,11 @@ function App() {
   const timelineClips = useMemo(() => [
     {
       id: 1,
-      project: projectsData.projects[2], // RINSE & REPEAT
-      title: projectsData.projects[2].title,
-      color: projectsData.projects[2].timeline_color,
+      project: projectsData.projects[0], // RINSE & REPEAT
+      title: projectsData.projects[0].title,
+      color: projectsData.projects[0].timeline_color,
       start: 0,
-      duration: durationToSeconds(projectsData.projects[2].duration),
+      duration: durationToSeconds(projectsData.projects[0].duration),
       track: 'v1'
     },
     {
@@ -52,18 +52,18 @@ function App() {
       project: projectsData.projects[1], // Floatin'
       title: projectsData.projects[1].title,
       color: projectsData.projects[1].timeline_color,
-      start: durationToSeconds(projectsData.projects[2].duration) + 5, // 5 sec gap
+      start: durationToSeconds(projectsData.projects[0].duration) + 5, // 5 sec gap
       duration: durationToSeconds(projectsData.projects[1].duration),
       track: 'v1'
     },
     {
       id: 3,
-      project: projectsData.projects[0], // WAKE UP
-      title: projectsData.projects[0].title,
-      color: projectsData.projects[0].timeline_color,
-      start: durationToSeconds(projectsData.projects[2].duration) +
+      project: projectsData.projects[2], // WAKE UP
+      title: projectsData.projects[2].title,
+      color: projectsData.projects[2].timeline_color,
+      start: durationToSeconds(projectsData.projects[0].duration) +
              durationToSeconds(projectsData.projects[1].duration) + 10, // 5 sec gaps
-      duration: durationToSeconds(projectsData.projects[0].duration),
+      duration: durationToSeconds(projectsData.projects[2].duration),
       track: 'v1'
     }
   ], []); // Empty deps - projects data is static
@@ -178,7 +178,7 @@ function App() {
 
       // If starting playback and no project is selected, select the first clip (RINSE & REPEAT)
       if (newPlayingState && !activeProject) {
-        setActiveProject(projectsData.projects[2]); // RINSE & REPEAT
+        setActiveProject(projectsData.projects[0]); // RINSE & REPEAT
         setCurrentTime(0);
       }
 
@@ -264,7 +264,7 @@ function App() {
         window.location.href = 'mailto:sharpteethenterteinment@gmail.com';
       }
 
-      // 1 for RINSE & REPEAT (projectsData.projects[2])
+      // 1 for RINSE & REPEAT (projectsData.projects[0])
       if (e.key === '1') {
         e.preventDefault();
         const clip = timelineClips.find(c => c.id === 1);
@@ -288,7 +288,7 @@ function App() {
         }
       }
 
-      // 3 for WAKE UP (projectsData.projects[0])
+      // 3 for WAKE UP (projectsData.projects[2])
       if (e.key === '3') {
         e.preventDefault();
         const clip = timelineClips.find(c => c.id === 3);

@@ -7,50 +7,6 @@
   },
   "projects": [
     {
-      "id": 1,
-      "title": "WAKE UP",
-      "year": 2024,
-      "genre": "Stylistic Exercise",
-      "duration": "0:32",
-      "synopsis": "WAKE UP is a stylistic exercise exploring form, tension, and visual minimalism. This is not a narrative. It's an observation.",
-      "platform": "vimeo",
-      "video_id": "1156799822",
-      "director": "Sharpteeth Team",
-      "timeline_color": "#FF0000",
-      "festivals": [],
-      "credits": {
-        "director": "Vajk Chiminello",
-        "cast": [
-          {
-            "actor": "Zeno Zanolli",
-            "character": "Matt Walker"
-          }
-        ]
-      }
-    },
-    {
-      "id": 2,
-      "title": "Floatin'",
-      "year": 2025,
-      "genre": "Stylistic Exercise",
-      "duration": "0:33",
-      "synopsis": "FLOATIN' a short stylistic exercise exploring surreal imagery, tension, and the quiet delirium of insomnia. Not a story, but a moment suspended.",
-      "platform": "vimeo",
-      "video_id": "1156796297",
-      "director": "Sharpteeth Team",
-      "timeline_color": "#FF0000",
-      "festivals": [],
-      "credits": {
-        "director": "Vajk Chiminello",
-        "cast": [
-          {
-            "actor": "Zeno Zanolli",
-            "character": "The guy"
-          }
-        ]
-      }
-    },
-    {
       "id": 3,
       "title": "RINSE & REPEAT",
       "year": 2025,
@@ -81,6 +37,50 @@
           {
             "actor": "Martino Rabito",
             "character": "The cyclist"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "Floatin'",
+      "year": 2025,
+      "genre": "Stylistic Exercise",
+      "duration": "0:33",
+      "synopsis": "FLOATIN' a short stylistic exercise exploring surreal imagery, tension, and the quiet delirium of insomnia. Not a story, but a moment suspended.",
+      "platform": "vimeo",
+      "video_id": "1156796297",
+      "director": "Sharpteeth Team",
+      "timeline_color": "#FF0000",
+      "festivals": [],
+      "credits": {
+        "director": "Vajk Chiminello",
+        "cast": [
+          {
+            "actor": "Zeno Zanolli",
+            "character": "The guy"
+          }
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "title": "WAKE UP",
+      "year": 2024,
+      "genre": "Stylistic Exercise",
+      "duration": "0:32",
+      "synopsis": "WAKE UP is a stylistic exercise exploring form, tension, and visual minimalism. This is not a narrative. It's an observation.",
+      "platform": "vimeo",
+      "video_id": "1156799822",
+      "director": "Sharpteeth Team",
+      "timeline_color": "#FF0000",
+      "festivals": [],
+      "credits": {
+        "director": "Vajk Chiminello",
+        "cast": [
+          {
+            "actor": "Zeno Zanolli",
+            "character": "Matt Walker"
           }
         ]
       }
