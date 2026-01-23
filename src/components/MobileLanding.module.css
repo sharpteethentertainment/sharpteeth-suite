@@ -25,7 +25,7 @@
 /* Form container positioned on the image */
 .formContainer {
   position: absolute;
-  top: 65%;
+  top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
   width: 90%;
@@ -58,13 +58,24 @@
   background: rgba(128, 128, 128, 0.3);
   border: none;
   padding: 14px 20px;
-  font-family: 'Arial Narrow', Arial, sans-serif;
+  font-family: 'Arial Narrow', Arial, sans-serif !important;
   font-size: 14px;
   font-weight: normal;
-  color: #000;
+  color: #000 !important;
   text-transform: none;
   letter-spacing: 0.5px;
   outline: none;
+  -webkit-text-fill-color: #000 !important;
+  caret-color: #000;
+}
+
+.input:-webkit-autofill,
+.input:-webkit-autofill:hover,
+.input:-webkit-autofill:focus,
+.input:-webkit-autofill:active {
+  -webkit-text-fill-color: #000 !important;
+  -webkit-box-shadow: 0 0 0 30px rgba(128, 128, 128, 0.3) inset !important;
+  box-shadow: 0 0 0 30px rgba(128, 128, 128, 0.3) inset !important;
 }
 
 .input::placeholder {

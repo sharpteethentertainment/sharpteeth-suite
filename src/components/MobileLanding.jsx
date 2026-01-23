@@ -47,7 +47,7 @@ function MobileLanding() {
       setEmail('');
     } catch (err) {
       console.error('EmailJS error:', err);
-      setError('Something went wrong. Please try again.');
+      setError('Oops, something went wrong.');
     } finally {
       setIsSubmitting(false);
     }
@@ -71,6 +71,11 @@ function MobileLanding() {
             placeholder="ENTER YOUR EMAIL"
             className={styles.input}
             disabled={isSubmitted || isSubmitting}
+            style={{
+              color: '#000',
+              fontFamily: 'Arial Narrow, Arial, sans-serif',
+              WebkitTextFillColor: '#000'
+            }}
           />
           <button
             type="submit"
