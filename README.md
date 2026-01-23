@@ -53,5 +53,5 @@ The interface uses a 4-row grid layout:
 
 **Company**: Sharpteeth Entertainment
 **Tagline**: Bite into Cinema
-**Contact**: info@sharpteeth.com
-**Instagram**: @sharpteeh_ent
+**Contact**: sharpteethentertainment@gmail.com
+**Instagram**: @sharpteehent
