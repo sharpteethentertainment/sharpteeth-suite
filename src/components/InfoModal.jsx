@@ -57,7 +57,7 @@ function InfoModal({ onClose }) {
 
             <h2 style={{ marginTop: '32px' }}>Company Description</h2>
             <p>
-              Founded in 2023, SharpTeeth Entertainment aims to disrupt the indie film landscape by offering talented directors the tools and creative autonomy to produce impactful short films. Our primary mission is to empower small, yet promising filmmakers by providing them with resources, mentorship, and platforms to showcase their talent. The founder, Vajk Chiminello, aims to become the youngest director nominated for an Oscar while establishing SharpTeeth Entertainment as a beacon of creative ingenuity in modern cinema.
+              Founded in 2023, SharpTeeth Entertainment aims to disrupt the indie film landscape by offering talented directors the tools and creative autonomy to produce impactful short films. Our primary mission is to empower small, yet promising filmmakers by providing them with resources, mentorship, and platforms to showcase their talent. The founder, Vajk Chiminello, aims to establish SharpTeeth Entertainment as a beacon of creative ingenuity in modern cinema.
             </p>
           </div>
         )}
