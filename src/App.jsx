@@ -7,9 +7,11 @@ import ProgramViewer from './components/ProgramViewer';
 import Timeline from './components/Timeline';
 import EffectsPanel from './components/EffectsPanel';
 import Dock from './components/Dock';
+import MobileLanding from './components/MobileLanding';
 import projectsData from './data/projects.json';
 
 function App() {
+  const [isMobile, setIsMobile] = useState(false);
   const [activeProject, setActiveProject] = useState(projectsData.projects[0]); // Start with RINSE & REPEAT (first clip in timeline)
   const [currentTime, setCurrentTime] = useState(0); // Current playback time in seconds
   const [duration, setDuration] = useState(0); // Total duration
@@ -219,6 +221,18 @@ function App() {
     });
   }, [frameTime, totalDuration, timelineClips, activeProject]);
 
+  // Detect mobile devices
+  useEffect(() => {
+    const checkMobile = () => {
+      setIsMobile(window.innerWidth <= 768);
+    };
+
+    checkMobile();
+    window.addEventListener('resize', checkMobile);
+
+    return () => window.removeEventListener('resize', checkMobile);
+  }, []);
+
   // Handle keyboard shortcuts
   useEffect(() => {
 
@@ -346,6 +360,11 @@ function App() {
       }
     };
   }, [movePlayhead, timelineClips, activeProject, handlePlayPause]); // Added handlePlayPause
+
+  // Show mobile landing page on mobile devices
+  if (isMobile) {
+    return <MobileLanding />;
+  }
 
   return (
     <div className={styles.appContainer}>
