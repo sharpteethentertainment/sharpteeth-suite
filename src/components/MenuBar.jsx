@@ -93,21 +93,20 @@ function MenuBar() {
       {showInfoModal && <InfoModal onClose={() => setShowInfoModal(false)} />}
       {showHelpModal && <HelpModal onClose={() => setShowHelpModal(false)} />}
       {showKeyboardShortcutsModal && <KeyboardShortcutsModal onClose={() => setShowKeyboardShortcutsModal(false)} />}
-    <nav className={styles.menuBar} role="navigation" aria-label="Main menu">
+    <div className={styles.menuBar}>
       <div className={styles.logoSection}>
         <div className={styles.logo}>
-          <h1 style={{ color: 'var(--brand-red)', fontWeight: 'bold', fontSize: '20px', margin: 0 }}>
+          <span style={{ color: 'var(--brand-red)', fontWeight: 'bold', fontSize: '20px' }}>
             SHARPTEETH
-          </h1>
+          </span>
         </div>
       </div>
 
-      <ul className={styles.menuItems} ref={menuRef} role="menubar">
+      <div className={styles.menuItems} ref={menuRef}>
         {Object.keys(menus).map((menuName) => (
-          <li
+          <div
             key={menuName}
             className={styles.menuItem}
-            role="menuitem"
             onClick={() => {
               // Only toggle dropdown for menus that have items
               if (menus[menuName]) {
@@ -135,14 +134,14 @@ function MenuBar() {
                 ))}
               </div>
             )}
-          </li>
+          </div>
         ))}
-      </ul>
+      </div>
 
       <div className={styles.projectTitle}>
-        <h2 style={{ fontSize: '11px', fontWeight: 'normal', margin: 0 }}>SHARPTEETH ENTERTAINMENT - EDITING SUITE</h2>
+        SHARPTEETH ENTERTAINMENT - EDITING SUITE
       </div>
-    </nav>
+    </div>
     </>
   );
 }

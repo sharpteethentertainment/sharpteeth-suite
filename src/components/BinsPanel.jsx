@@ -6,10 +6,10 @@ function BinsPanel({ projects, activeProject, onSelectProject }) {
   const [expandedBin, setExpandedBin] = useState(true);
 
   return (
-    <article className={styles.binsPanel}>
-      <header className={styles.header}>
-        <h3 style={{ margin: 0, fontSize: '11px', fontWeight: 'bold' }}>BINS</h3>
-      </header>
+    <div className={styles.binsPanel}>
+      <div className={styles.header}>
+        <span>BINS</span>
+      </div>
 
       <div className={styles.binsList}>
         <div className={styles.bin}>
@@ -18,7 +18,7 @@ function BinsPanel({ projects, activeProject, onSelectProject }) {
             onClick={() => setExpandedBin(!expandedBin)}
           >
             <span className={styles.arrow}>{expandedBin ? '▼' : '▶'}</span>
-            <h4 style={{ margin: 0, fontSize: '11px', fontWeight: 'normal' }}>Sharpteeth Projects</h4>
+            <span>Sharpteeth Projects</span>
           </div>
 
           {expandedBin && (
@@ -48,10 +48,10 @@ function BinsPanel({ projects, activeProject, onSelectProject }) {
         </div>
       </div>
 
-      <footer className={styles.binStats}>
+      <div className={styles.binStats}>
         {projects?.length || 0} clips
-      </footer>
-    </article>
+      </div>
+    </div>
   );
 }
 
