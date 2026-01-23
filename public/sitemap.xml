@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://sharpteeth-suite.vercel.app/</loc>
+    <lastmod>2026-01-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://sharpteeth-suite.vercel.app/</loc>
+    <lastmod>2026-01-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:title>RINSE &amp; REPEAT - Short Film</video:title>
+      <video:description>When the clock is ticking, even the smallest mistake can feel like the end. A 2:27 short film by Sharpteeth Entertainment, directed by Vajk Chiminello.</video:description>
+      <video:duration>147</video:duration>
+      <video:player_loc>https://vimeo.com/1108710622</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://sharpteeth-suite.vercel.app/</loc>
+    <lastmod>2026-01-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:title>Floatin' - Stylistic Exercise</video:title>
+      <video:description>A short stylistic exercise exploring surreal imagery, tension, and the quiet delirium of insomnia.</video:description>
+      <video:duration>33</video:duration>
+      <video:player_loc>https://vimeo.com/1156796297</video:player_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://sharpteeth-suite.vercel.app/</loc>
+    <lastmod>2026-01-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:title>WAKE UP - Stylistic Exercise</video:title>
+      <video:description>A stylistic exercise exploring form, tension, and visual minimalism.</video:description>
+      <video:duration>32</video:duration>
+      <video:player_loc>https://vimeo.com/1156799822</video:player_loc>
+    </video:video>
+  </url>
+</urlset>
