@@ -21,101 +21,118 @@
 
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: #FF0000;
             min-height: 100vh;
             display: flex;
+            flex-direction: column;
             align-items: center;
-            justify-content: center;
-            padding: 20px;
+            justify-content: flex-start;
+            padding: 60px 20px 20px;
         }
 
         .container {
-            background: white;
-            border-radius: 20px;
-            padding: 40px 30px;
+            background: transparent;
+            border-radius: 0;
+            padding: 0 30px;
             max-width: 400px;
             width: 100%;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            box-shadow: none;
             text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
         .logo {
-            width: 80px;
-            height: 80px;
-            margin: 0 auto 20px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border-radius: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 40px;
+            display: none;
         }
 
         h1 {
-            color: #333;
-            font-size: 28px;
+            color: #000000;
+            font-size: 48px;
+            font-weight: 900;
             margin-bottom: 10px;
+            letter-spacing: 0;
+            white-space: nowrap;
         }
 
         .subtitle {
-            color: #666;
-            font-size: 16px;
-            margin-bottom: 30px;
+            color: #000000;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 0;
+            line-height: 1.4;
+        }
+
+        .form-wrapper {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+            max-width: 400px;
+            padding: 0 20px;
         }
 
         .coming-soon {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 12px 24px;
-            border-radius: 30px;
-            font-size: 14px;
-            font-weight: 600;
-            display: inline-block;
-            margin-bottom: 30px;
+            display: none;
         }
 
         .description {
-            color: #555;
-            font-size: 15px;
-            line-height: 1.6;
-            margin-bottom: 30px;
+            display: none;
         }
 
         .email-form {
             display: flex;
-            flex-direction: column;
-            gap: 15px;
+            flex-direction: row;
+            gap: 0;
+            align-items: stretch;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.3);
         }
 
         .email-input {
-            padding: 15px 20px;
-            border: 2px solid #e0e0e0;
-            border-radius: 30px;
-            font-size: 16px;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 0;
+            font-size: 14px;
             outline: none;
             transition: all 0.3s;
+            background: transparent;
+            width: 250px;
+            color: #FFFFFF;
+            text-align: center;
+            font-family: 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .email-input::placeholder {
+            color: #000000;
+            opacity: 1;
+            text-align: center;
+            font-family: 'Arial Narrow', Arial, sans-serif;
         }
 
         .email-input:focus {
-            border-color: #667eea;
-            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+            border: none;
+            box-shadow: none;
         }
 
         .notify-button {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
+            background: #000000;
+            color: #FF0000;
             border: none;
-            padding: 15px 30px;
-            border-radius: 30px;
-            font-size: 16px;
-            font-weight: 600;
+            padding: 12px 30px;
+            border-radius: 0;
+            font-size: 14px;
+            font-weight: 700;
             cursor: pointer;
             transition: transform 0.2s, box-shadow 0.2s;
+            letter-spacing: 1px;
         }
 
         .notify-button:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
         }
 
         .notify-button:active {
@@ -128,66 +145,71 @@
         }
 
         .success-message {
-            background: #4caf50;
-            color: white;
+            background: transparent;
+            color: #000000;
             padding: 15px;
-            border-radius: 10px;
-            margin-top: 15px;
+            border-radius: 0;
+            margin-top: 20px;
             display: none;
+            font-weight: 400;
+            font-size: 14px;
+            font-family: 'Arial Narrow', Arial, sans-serif;
         }
 
         .error-message {
-            background: #f44336;
-            color: white;
+            background: transparent;
+            color: #000000;
             padding: 15px;
-            border-radius: 10px;
+            border-radius: 5px;
             margin-top: 15px;
             display: none;
+            font-weight: 700;
         }
 
         .features {
-            margin-top: 30px;
-            padding-top: 30px;
-            border-top: 1px solid #e0e0e0;
+            display: none;
         }
 
         .feature {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            margin-bottom: 15px;
-            text-align: left;
+            display: none;
         }
 
         .feature-icon {
-            width: 40px;
-            height: 40px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
+            display: none;
         }
 
         .feature-text {
-            color: #555;
-            font-size: 14px;
+            display: none;
+        }
+
+        .copyright {
+            position: fixed;
+            bottom: 20px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            color: #000000;
+            font-size: 11px;
+            font-weight: 400;
+            letter-spacing: 1px;
+            font-family: 'Arial Narrow', Arial, sans-serif;
         }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="logo">🎬</div>
-        <h1>Sharpteeth Entertainment</h1>
-        <p class="subtitle">Professional Editing Suite</p>
+        <h1>SHARPTEETH</h1>
+        <p class="subtitle">TO ENSURE FULL A FULL EXPERIENCE<br>OPEN THE SITE ON PC/MAC</p>
 
         <div class="coming-soon">Coming Soon to Mobile</div>
 
         <p class="description">
             We're working on bringing our powerful video editing suite to your mobile device. Be the first to know when we launch!
         </p>
+    </div>
 
+    <div class="form-wrapper">
         <form class="email-form" id="emailForm">
             <input
                 type="email"
@@ -197,18 +219,21 @@
                 id="emailInput"
             >
             <button type="submit" class="notify-button" id="submitBtn">
-                Notify Me
+                INSERT
             </button>
         </form>
 
         <div class="success-message" id="successMessage">
-            🎉 Thanks! We'll notify you when we launch.
+            You're in! Stay tuned for updates.
         </div>
 
         <div class="error-message" id="errorMessage">
-            ❌ Oops! Something went wrong. Please try again.
+            Oops! Something went wrong. Please try again.
         </div>
+        </form>
+    </div>
 
+    <div class="container">
         <div class="features">
             <div class="feature">
                 <div class="feature-icon">✂️</div>
@@ -223,6 +248,9 @@
                 <div class="feature-text">Audio synchronization</div>
             </div>
         </div>
+
+    <div class="copyright">
+        © 2026 SHARP TEETH ENTERTAINMENT
     </div>
 
     <script>
@@ -261,7 +289,7 @@
                 setTimeout(() => {
                     successMessage.style.display = 'none';
                     submitBtn.disabled = false;
-                    submitBtn.textContent = 'Notify Me';
+                    submitBtn.textContent = 'INSERT';
                 }, 3000);
 
             } catch (error) {
@@ -271,7 +299,7 @@
                 setTimeout(() => {
                     errorMessage.style.display = 'none';
                     submitBtn.disabled = false;
-                    submitBtn.textContent = 'Notify Me';
+                    submitBtn.textContent = 'INSERT';
                 }, 3000);
             }
         });
