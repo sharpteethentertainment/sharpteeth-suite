@@ -368,16 +368,21 @@ function App() {
 
   return (
     <div className={styles.appContainer}>
-      <MenuBar />
+      <header>
+        <MenuBar />
+      </header>
 
-      <div className={styles.contentArea}>
-        <BinsPanel
-          projects={projectsData.projects}
-          activeProject={activeProject}
-          onSelectProject={setActiveProject}
-        />
+      <main className={styles.contentArea} role="main" aria-label="Video editing workspace">
+        <section aria-label="Project bins">
+          <BinsPanel
+            projects={projectsData.projects}
+            activeProject={activeProject}
+            onSelectProject={setActiveProject}
+          />
+        </section>
 
-        <VideoViewerIframe
+        <section aria-label="Video viewers">
+          <VideoViewerIframe
           title="SOURCE"
           videoUrl={getVideoUrl(activeProject)}
           playing={playing}
@@ -393,15 +398,19 @@ function App() {
         <ProgramViewer
           title="PROGRAM"
         />
+        </section>
 
-        <EffectsPanel
-          activeProject={activeProject}
-          activeTab={activeTab}
-          setActiveTab={setActiveTab}
-        />
-      </div>
+        <aside aria-label="Effects panel">
+          <EffectsPanel
+            activeProject={activeProject}
+            activeTab={activeTab}
+            setActiveTab={setActiveTab}
+          />
+        </aside>
+      </main>
 
-      <Timeline
+      <footer aria-label="Timeline controls">
+        <Timeline
         clips={timelineClips}
         currentTime={currentTime}
         totalDuration={totalDuration}
@@ -416,6 +425,8 @@ function App() {
           setSourceSeekTime(0); // Seek to start of the clip
         }}
       />
+
+      </footer>
 
       <Dock playing={playing} />
     </div>
