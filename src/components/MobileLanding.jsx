@@ -55,14 +55,16 @@ function MobileLanding() {
 
   return (
     <div className={styles.container}>
-      <img
-        src="/sharpteethmobile.png"
-        alt="Sharpteeth Entertainment"
-        className={styles.backgroundImage}
-      />
+      <div className={styles.content}>
+        <div className={styles.header}>
+          <h1 className={styles.title}>SHARPTEETH</h1>
+          <p className={styles.subtitle}>
+            TO ENSURE A FULL EXPERIENCE<br />
+            OPEN THE SITE ON PC/MAC
+          </p>
+        </div>
 
-      {/* Functional form positioned on the clean image */}
-      <div className={styles.formContainer}>
+        <div className={styles.formContainer}>
         <form onSubmit={handleSubmit} className={styles.form}>
           <input
             type="email"
@@ -93,6 +95,11 @@ function MobileLanding() {
             You're in. Stay tuned for updates.
           </p>
         )}
+        </div>
+
+        <div className={styles.footer}>
+          <p>© 2026 SHARPTEETH ENTERTAINMENT</p>
+        </div>
       </div>
     </div>
   );
