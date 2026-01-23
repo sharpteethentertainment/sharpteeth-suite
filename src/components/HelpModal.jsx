@@ -181,18 +181,6 @@ function HelpModal({ onClose }) {
                 </li>
               </ul>
             </section>
-
-            <section className={styles.section}>
-              <h3>Available Projects</h3>
-              <p>
-                The suite features three video projects:
-              </p>
-              <ul>
-                <li><strong>RINSE &amp; REPEAT</strong> - Music video (Vimeo)</li>
-                <li><strong>Floatin'</strong> - Music video (YouTube)</li>
-                <li><strong>WAKE UP</strong> - Music video (YouTube)</li>
-              </ul>
-            </section>
           </div>
         )}
       </div>
